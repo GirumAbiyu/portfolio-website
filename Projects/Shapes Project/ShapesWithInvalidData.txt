@@ -1,0 +1,9 @@
+Circle,yellow,-3.0
+Circle,red,12.5
+Triangle,green,3,4,5
+Rectangle,blue,20.5,4.5
+Rectangle,red,-3.5,-5.1
+Circle,gray,15.1
+Rectangle,orange,4.0,-4.0
+Rectangle,black,-2.0,4.0
+Rectangle,dark green,5.0,14.5
